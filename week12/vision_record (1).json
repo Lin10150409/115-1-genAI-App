@@ -1,0 +1,36 @@
+{
+  "task": "圖片問答",
+  "question": "圖片中有幾台飛機？請附可見原文及不確定處。",
+  "detail": "auto",
+  "model": "gpt-5.4-mini",
+  "mode": "真實API",
+  "filename": "receipt_clear.png",
+  "image": {
+    "mime_type": "image/png",
+    "width": 1000,
+    "height": 800,
+    "original_format": "PNG",
+    "original_bytes": 34282,
+    "sent_bytes": 34282,
+    "original_sha256": "6b34f1e2ce6249ea69af79d536e2215287f19d0dc55659011755e56fc8a127b6",
+    "sent_sha256": "6b34f1e2ce6249ea69af79d536e2215287f19d0dc55659011755e56fc8a127b6"
+  },
+  "result": "圖片中**沒有飛機**，可見的是一張收據/測試單據。\n\n**直接可見的證據：**\n- `DEMO CAFE - CLASSROOM FIXTURE`\n- `Date: 2026-11-11`\n- `Coffee  2 x 80  160`\n- `Sandwich  1 x 95  95`\n- `Notebook  1 x 45  45`\n- `TOTAL TWD  300`\n- `Fictional test data. Not a real receipt.`\n\n**不確定處：**\n- 圖片內容是文字單據，**未見任何飛機圖像**；因此飛機數量可確認為 **0**。",
+  "usage": {
+    "input_tokens": 1117,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 160,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 1277
+  },
+  "needs_human_review": true
+}
