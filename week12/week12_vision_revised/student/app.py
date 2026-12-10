@@ -206,7 +206,7 @@ if st.button("清除結果"):
 
 # ---------- 3. 表單：圖片、問題與detail（改了要重新提交） ----------
 with st.form("vision_form"):
-    uploaded = st.file_uploader("圖片檔案（選「上傳自己的圖片」時使用）",
+    uploaded = st.file_uploader("圖片檔案（有上傳就優先使用；沒上傳則用上方選的範例）",
                                 type=["png", "jpg", "jpeg", "webp", "gif"], max_upload_size=2)
     if task == "圖片問答":
         # 預設問題跟著圖片來源換：書桌圖問描述、截圖問元件與錯誤訊息，其他問收據的日期與總額
@@ -227,10 +227,11 @@ if submitted:
     st.session_state.update(preview=None, result=None, error=None)
     try:
         # ---------- 4. 讀圖 → 本機檢查 → A組content：都在本機 ----------
-        if source == "上傳自己的圖片":
-            if uploaded is None:
-                raise ValueError("請先選擇圖片")
+        # 有上傳圖片就優先使用上傳的圖，不必再手動切換圖片來源
+        if uploaded is not None:
             raw, filename = uploaded.getvalue(), uploaded.name
+        elif source == "上傳自己的圖片":
+            raise ValueError("請先選擇圖片")
         else:
             filename = SAMPLE_FILES[source]
             raw = (PACKAGE / "sample_data" / filename).read_bytes()
