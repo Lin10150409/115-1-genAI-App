@@ -1,0 +1,82 @@
+{
+  "answer": "有，**文件上有寫「目前最新版本」的確切發布日期**，例如最新的 release notes 頁面標示 **Version 1.68.0** 的 **Release date: December 1, 2026**。另外，總覽頁也明確指向 release notes 與 roadmap。([docs.streamlit.io](https://docs.streamlit.io/develop/quick-reference/release-notes))\n\n但如果你問的是**「下一個大版本」是否有官方預先公布的確切發布日期**，我在官方文件找到的是 **Roadmap / Pre-release features** 這類「先知道方向」的頁面，沒有看到一個對外公開、寫死的「下一個大版本發布日」；文件也說 pre-release 只是讓你在穩定前先試用，並不是正式發行日期公告。([docs.streamlit.io](https://docs.streamlit.io/develop/quick-reference))\n\n如果你要，我可以再幫你只查 **Streamlit roadmap** 裡有沒有提到某個版本或時間點。",
+  "citations": [
+    {
+      "title": "Release notes - Streamlit Docs",
+      "url": "https://docs.streamlit.io/develop/quick-reference/release-notes"
+    },
+    {
+      "title": "Quick reference - Streamlit Docs",
+      "url": "https://docs.streamlit.io/develop/quick-reference"
+    }
+  ],
+  "consulted_urls": [
+    "https://docs.streamlit.io/develop/quick-reference/release-notes",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2026",
+    "https://docs.streamlit.io/develop/quick-reference",
+    "https://docs.streamlit.io/develop/quick-reference/prerelease",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2025",
+    "https://docs.streamlit.io/get-started/why-streamlit",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2024?_gac=1.61418078.1687503699.CjwKCAjw-b-kBhB-EiwA4fvKrFKTZI_P0O-00tLCMTDwld6KzSUEoH6eeRrykZ-P__tReybrz7ADKBoCrLgQAvD_BwE",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2023",
+    "https://docs.streamlit.io/develop/concepts/ai-agents/coding-agents",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2022",
+    "https://docs.streamlit.io/develop/api-reference/cli/skills",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2019"
+  ],
+  "search_queries": [
+    "next release date"
+  ],
+  "question": "Streamlit 官方文件有寫下一個大版本的確切發布日期嗎？",
+  "task": {
+    "query": "next release date",
+    "allowed_domains": [
+      "docs.streamlit.io"
+    ]
+  },
+  "model": "gpt-5.4-mini",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_d4fa5312fd084b5586528ee0066498d0",
+    "arguments": {
+      "search_query": "next release date",
+      "scope": "Streamlit"
+    }
+  },
+  "queried_at_utc": "2026-12-17T04:49:13.221390+00:00",
+  "publication_date": null,
+  "usage": [
+    {
+      "input_tokens": 413,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 27,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 440
+    },
+    {
+      "input_tokens": 8808,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 280,
+      "output_tokens_details": {
+        "reasoning_tokens": 34
+      },
+      "total_tokens": 9088
+    }
+  ]
+}
