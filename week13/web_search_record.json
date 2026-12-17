@@ -1,0 +1,84 @@
+{
+  "answer": "`st.cache_data` 的 `ttl` 是 **cache entry 的存活時間（time to live）**。意思是：快取資料存活多久，超過這段時間後，下一次呼叫同一個函式時，Streamlit 會把舊快取丟掉，重新執行函式並存入新結果。這可用來避免拿到太舊的資料。([docs.streamlit.io](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data?utm_source=openai))\n\n`ttl` 可以寫成幾種形式：  \n- `None`：永不過期，這是預設值。  \n- 數字：代表秒數，例如 `ttl=3600`。  \n- 字串：可用 Pandas `Timedelta` 支援的格式，例如 `\"1D\"`、`\"1.5 days\"`、`\"1h23s\"`。  \n- `timedelta` 物件：例如 `timedelta(days=1)`。([docs.streamlit.io](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data?utm_source=openai))\n\n補充：如果你設定了 `persist=\"disk\"` 或 `persist=True`，`ttl` 會被忽略。([docs.streamlit.io](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data?utm_source=openai))\n\n簡單範例：\n```python\n@st.cache_data(ttl=600)\ndef load_data():\n    ...\n```\n這代表快取 600 秒（10 分鐘）。([docs.streamlit.io](https://docs.streamlit.io/develop/tutorials/databases/tableau?utm_source=openai))\n\n如果你要，我也可以順便幫你解釋 `ttl` 跟 `max_entries` 的差別。",
+  "citations": [
+    {
+      "title": "st.cache_data - Streamlit Docs",
+      "url": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data?utm_source=openai"
+    },
+    {
+      "title": "Connect Streamlit to Tableau - Streamlit Docs",
+      "url": "https://docs.streamlit.io/develop/tutorials/databases/tableau?utm_source=openai"
+    }
+  ],
+  "consulted_urls": [
+    "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/1.45.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/develop/concepts/architecture/caching",
+    "https://docs.streamlit.io/1.59.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/1.31.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/develop/quick-reference/release-notes/2023",
+    "https://docs.streamlit.io/1.63.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/1.22.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/1.49.0/develop/api-reference/caching-and-state/st.cache_data",
+    "https://docs.streamlit.io/develop/concepts/design/performance",
+    "https://docs.streamlit.io/develop/tutorials/databases/tableau",
+    "https://docs.streamlit.io/knowledge-base/deploy/resource-limits",
+    "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.cache_data?utm_source=openai",
+    "https://docs.streamlit.io/develop/tutorials/databases/tableau?utm_source=openai"
+  ],
+  "search_queries": [
+    "site:docs.streamlit.io st.cache_data ttl parameter"
+  ],
+  "question": "st.cache_data 的 ttl 參數是什麼意思？",
+  "task": {
+    "query": "st.cache_data ttl parameter",
+    "allowed_domains": [
+      "docs.streamlit.io"
+    ]
+  },
+  "model": "gpt-5.4-mini",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_f6527ddd88a249fca37b9b692b176a76",
+    "arguments": {
+      "search_query": "st.cache_data ttl parameter",
+      "scope": "Streamlit"
+    }
+  },
+  "queried_at_utc": "2026-12-16T09:55:33.822057+00:00",
+  "publication_date": null,
+  "usage": [
+    {
+      "input_tokens": 409,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 29,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 438
+    },
+    {
+      "input_tokens": 8748,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 421,
+      "output_tokens_details": {
+        "reasoning_tokens": 34
+      },
+      "total_tokens": 9169
+    }
+  ]
+}
